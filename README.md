@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Bugraalgan/Bugraalgan/main/assets/header.svg?v=3" alt="Buğra Algan — Software Engineering" width="100%"/>
+<img src="./assets/fullstack-dotnet-banner.svg" alt="Buğra Algan — Full-Stack .NET Developer" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1800&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;From+User+Interfaces+to+REST+APIs;Developing+AI-powered+Applications;Engineering+Data-driven+Solutions" alt="Animated engineering interests"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1800&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+.NET+Developer;ASP.NET+Core+%7C+C%23+%7C+Web+API;Building+End-to-End+Web+Applications;Exploring+AI+Integration+with+.NET" alt="Animated engineering interests"/>
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-0284C7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bugraalgan?tab=repositories)
 
@@ -10,15 +10,15 @@
 
 ## About me
 
-I'm a **Software Engineering student and Full-Stack Developer** building end-to-end applications — from responsive user interfaces and administration panels to REST APIs, authentication and database systems. I also explore AI-powered applications and data analytics through hands-on engineering projects.
+I'm a **Software Engineering student and Full-Stack .NET Developer** focused on building end-to-end web applications with C# and ASP.NET Core. I develop responsive user interfaces, administration panels, RESTful APIs, authentication and database-driven systems. I also explore AI integration and data analytics within the .NET ecosystem.
 
-**My focus:** Full-Stack Development · Software Architecture · AI Integration · Data Analytics
+**Current focus:** Full-Stack .NET Development · ASP.NET Core MVC & Web API · Software Architecture
 
 ## Engineering toolkit
 
 <div align="center">
 
-**FULL-STACK DEVELOPMENT & DATABASES**
+**.NET DEVELOPMENT & DATABASES**
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=dark" alt="C#, .NET, MongoDB"/>
 
@@ -27,7 +27,7 @@ I'm a **Software Engineering student and Full-Stack Developer** building end-to-
 ![REST API](https://img.shields.io/badge/REST_API-0284C7?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-334155?style=flat-square&logo=jsonwebtokens)
 
-**AI & DATA ANALYTICS**
+**AI INTEGRATION & DATA ANALYTICS**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-0F766E?style=for-the-badge)
 ![ML.NET](https://img.shields.io/badge/ML.NET-512BD4?style=for-the-badge)
@@ -43,9 +43,9 @@ I'm a **Software Engineering student and Full-Stack Developer** building end-to-
 
 </div>
 
-## Featured engineering projects
+## Featured .NET projects
 
-Selected applications spanning user experience, server-side logic, databases and intelligent features. Click any preview to explore its repository.
+End-to-end .NET applications combining user interfaces, application logic, APIs and databases. Click any preview to explore its repository.
 
 <table>
 <tr>
@@ -78,7 +78,7 @@ Selected applications spanning user experience, server-side logic, databases and
 </tr>
 </table>
 
-### AI, security & software architecture
+### Additional .NET projects
 
 - **[InsureAI](https://github.com/Bugraalgan/InsureAI)** — AI-assisted insurance document analysis, message classification and forecasting.
 - **[JwtMusic](https://github.com/Bugraalgan/JwtMusic)** — REST API and web UI with JWT authentication and ASP.NET Identity.
@@ -104,7 +104,7 @@ A living record of my contributions, updated automatically.
 
 <div align="center">
 
-**From interface to infrastructure — build with purpose.**
+**Building end-to-end applications with .NET.**
 
 [Explore all repositories →](https://github.com/Bugraalgan?tab=repositories)
 
