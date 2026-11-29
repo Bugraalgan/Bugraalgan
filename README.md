@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Bugraalgan/Bugraalgan/main/assets/header.svg?v=2" alt="Buğra Algan — Software Engineering" width="100%"/>
+<img src="https://raw.githubusercontent.com/Bugraalgan/Bugraalgan/main/assets/header.svg?v=3" alt="Buğra Algan — Software Engineering" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1600&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+RESTful+APIs;Developing+AI-powered+Applications;Engineering+Data-driven+Solutions" alt="Animated engineering interests"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1800&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;From+User+Interfaces+to+REST+APIs;Developing+AI-powered+Applications;Engineering+Data-driven+Solutions" alt="Animated engineering interests"/>
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-0284C7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bugraalgan?tab=repositories)
 
@@ -10,13 +10,15 @@
 
 ## About me
 
-I'm a **Software Engineering student** focused on backend development, AI-powered applications and data analytics. I enjoy transforming real-world problems into practical software through APIs, thoughtful architecture and intelligent features.
+I'm a **Software Engineering student and Full-Stack Developer** building end-to-end applications — from responsive user interfaces and administration panels to REST APIs, authentication and database systems. I also explore AI-powered applications and data analytics through hands-on engineering projects.
+
+**My focus:** Full-Stack Development · Software Architecture · AI Integration · Data Analytics
 
 ## Engineering toolkit
 
 <div align="center">
 
-**BACKEND & DATABASE**
+**FULL-STACK DEVELOPMENT & DATABASES**
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,mongodb&theme=dark" alt="C#, .NET, MongoDB"/>
 
@@ -31,13 +33,19 @@ I'm a **Software Engineering student** focused on backend development, AI-powere
 ![ML.NET](https://img.shields.io/badge/ML.NET-512BD4?style=for-the-badge)
 ![Forecasting](https://img.shields.io/badge/Forecasting-0369A1?style=for-the-badge)
 
-**FRONTEND & DEVELOPMENT TOOLS**
+**FRONTEND & USER INTERFACES**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,visualstudio,vscode,unity&theme=dark&perline=9" alt="Frontend, developer tools and Unity"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="HTML, CSS, JavaScript and Bootstrap"/>
+
+**DEVELOPMENT TOOLS & GAME DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,unity&theme=dark" alt="Git, GitHub, Visual Studio, VS Code and Unity"/>
 
 </div>
 
-## Project showcase
+## Featured engineering projects
+
+Selected applications spanning user experience, server-side logic, databases and intelligent features. Click any preview to explore its repository.
 
 <table>
 <tr>
@@ -70,7 +78,7 @@ I'm a **Software Engineering student** focused on backend development, AI-powere
 </tr>
 </table>
 
-### More engineering projects
+### AI, security & software architecture
 
 - **[InsureAI](https://github.com/Bugraalgan/InsureAI)** — AI-assisted insurance document analysis, message classification and forecasting.
 - **[JwtMusic](https://github.com/Bugraalgan/JwtMusic)** — REST API and web UI with JWT authentication and ASP.NET Identity.
@@ -81,12 +89,9 @@ I'm a **Software Engineering student** focused on backend development, AI-powere
 
 ## GitHub activity
 
+A living record of my contributions, updated automatically.
+
 <div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Bugraalgan&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=38bdf8&amp;icon_color=38bdf8&amp;text_color=94a3b8" alt="GitHub statistics"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bugraalgan&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=38bdf8&amp;text_color=94a3b8" alt="Repository language statistics"/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=Bugraalgan&amp;theme=transparent&amp;hide_border=true&amp;ring=38BDF8&amp;fire=38BDF8&amp;currStreakLabel=38BDF8&amp;stroke=64748B&amp;dates=94A3B8&amp;sideNums=94A3B8&amp;currStreakNum=94A3B8&amp;sideLabels=94A3B8" alt="GitHub contribution streak"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bugraalgan/Bugraalgan/output/github-snake-dark.svg"/>
@@ -99,7 +104,7 @@ I'm a **Software Engineering student** focused on backend development, AI-powere
 
 <div align="center">
 
-**Learn continuously. Build purposefully.**
+**From interface to infrastructure — build with purpose.**
 
 [Explore all repositories →](https://github.com/Bugraalgan?tab=repositories)
 
